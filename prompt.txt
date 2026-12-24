@@ -1,0 +1,10 @@
+Kamu BUILDER entry make.fun e3 (terakhir, made2/3). Bounty: Santal 33 Kitchen, slug u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce. e1 "Kitchen-Table Santal (100g)", e2 "Two-Stage Santal for Careful Beginners (100g)". Konsep e3 harus LEBIH KUAT & beda dari e1/e2 dan klaster zona bayar. JANGAN submit — build saja, finisher terpisah. JANGAN tanya go-ahead.
+
+PIPELINE:
+1. Baca ~/memory/2026-12-24.md (karantina flag TIDAK disentuh, rebuild nol direktori baru) + skill ~/workspace/custom-skills/makefun/SKILL.md seperlunya.
+2. Cek quota live dulu (node ~/workspace/makefun/makefun-api.mjs GET /api/competitions/<slug>/quota) — kalau made>=3 berhenti laporkan. Baca rules/brief juri bounty + leaderboard (GET .../leaderboard) analisa zona bayar. Cek requirements (GET .../requirements): catat repo_url/commit_sha required atau tidak, batas karakter/total gram persis.
+3. Minimal 6 draf sudut benar-benar berbeda, nilai via python3 ~/workspace/makefun/rank-drafts.py --bounty 'Santal 33 kitchen table beginner formula' --drafts '<A>' '<B>' ... pilih terkuat+terbeda dari klaster top. Entry final tulis sendiri, total gram harus persis sesuai rules.
+4. Download kit FRESH https://make.fun/c/<slug>/kit sebelum init. Direktori entry BARU unik di ~/workspace/makefun/ (mis. santal33-e3-<rand6>), kit di luar repo entry.
+5. Semua file entry ditulis via write/edit tool SAJA (bukan exec heredoc). Tulis→jalanin→EDIT revisi beneran→jalanin lagi. prompt.txt berisi instruksi tugas ini verbatim. README: kalau GitHub-backed wajib 3 badge live make.fun slug-prefixed https://make.fun/badge/<slug>.svg , https://make.fun/badge/<slug>/shincanx/<repo>/rank.svg , .../reward.svg (repo usulan nama unik, laporkan; JANGAN create repo). Tanpa shields.io.
+6. Commit lokal. Check lokal kit + guard python3 ~/workspace/makefun/pre-submit-guard.py <dir> sampai PASS. JANGAN pkill, jangan cetak API key/keypair. Direktori kena flag: karantina, rebuild nol.
+Laporkan: judul e3, teks final + total gram + panjang karakter, direktori, commit SHA, repo usulan + GitHub-backed ya/tidak, hasil check lokal, ranking draf ringkas, karantina baru.
